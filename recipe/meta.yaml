@@ -1,4 +1,4 @@
-{% set python_min = "3.10" %}
+{% set python_min = "3.12" %}
 {% set name = "brainglobe-space" %}
 {% set version = "1.0.4" %}
 
